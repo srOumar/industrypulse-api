@@ -1,0 +1,28 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: industrypulse-db
+    environment:
+      POSTGRES_USER: industry_user
+      POSTGRES_PASSWORD: 12345
+      POSTGRES_DB: industrypulse
+    ports:
+      - "5433:5432"
+    volumes:
+      - industrypulse_data:/var/lib/postgresql/data
+
+  api:
+    build: .
+    container_name: industrypulse-backend
+    ports:
+      - "8080:8080"
+    environment:
+      # Dans Docker, l'API parle au conteneur "postgres" (port interne 5432), et non à "localhost" !
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/industrypulse
+      SPRING_DATASOURCE_USERNAME: industry_user
+      SPRING_DATASOURCE_PASSWORD: 12345
+    depends_on:
+      - postgres
+
+volumes:
+  industrypulse_data:
