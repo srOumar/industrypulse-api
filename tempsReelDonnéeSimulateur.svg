@@ -1,0 +1,54 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 695.6 248" width="695.6" height="248" id="m65235d__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m65235d__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#m65235d__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#m65235d__root .rect-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#m65235d__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#m65235d__root .arrow-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#m65235d__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#m65235d__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="m65235d__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="m65235d__node__n0" data-role="step">
+      <rect x="15" y="15" width="370" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="200" y="25" class="m-label t-label label-text" text-anchor="middle">Simulateur Multivac (Java 21 HttpClient)</text>
+    </g>
+    <g class="m-node shape inner" id="m65235d__node__n1" data-role="step">
+      <rect x="15" y="81" width="293.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="161.75" y="91" class="m-label t-label label-text" text-anchor="middle">IndustryPulse API (Spring Boot)</text>
+    </g>
+    <g class="m-node shape inner" id="m65235d__node__n2" data-role="step">
+      <rect x="15" y="147" width="276.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="153.25" y="157" class="m-label t-label label-text" text-anchor="middle">PostgreSQL (industrypulse-db)</text>
+    </g>
+    <g class="m-node shape inner" id="m65235d__node__n3" data-role="step">
+      <rect x="15" y="213" width="285" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="157.5" y="223" class="m-label t-label label-text" text-anchor="middle">Grafana (Dashboard Temps Réel)</text>
+    </g>
+    <g class="m-edge" id="m65235d__edge__n1__a1__0" data-role="connector">
+      <line x1="308.5" y1="91" x2="343.15" y2="91" class="m-path arrow-line" marker-end="url(#m65235d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m65235d__edge__n0__n1__0" data-role="connector">
+      <line x1="85.25" y1="35" x2="85.25" y2="79.65" class="m-path arrow-line" marker-end="url(#m65235d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m65235d__edge__n1__n2__0" data-role="connector">
+      <line x1="85.25" y1="101" x2="85.25" y2="145.65" class="m-path arrow-line" marker-end="url(#m65235d__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="m65235d__edge__n2__n3__0" data-role="connector">
+      <line x1="85.25" y1="167" x2="85.25" y2="211.65" class="m-path arrow-line" marker-end="url(#m65235d__mk-arrow)"/>
+    </g>
+    <g class="m-node m-note" id="m65235d__note__a0" data-role="annotation">
+      <text x="106.5" y="47" class="m-label t-label annotation-text" text-anchor="start">POST JSON toutes les 3s (http://api:8080/api/v1/telemetries)</text>
+    </g>
+    <g class="m-node m-note" id="m65235d__note__a1" data-role="annotation">
+      <text x="353" y="91" class="m-label t-label annotation-text" text-anchor="start">Détecte les alertes (&gt; 80°C ou &gt; 100 mbar)</text>
+    </g>
+    <g class="m-node m-note" id="m65235d__note__a2" data-role="annotation">
+      <text x="106.5" y="113" class="m-label t-label annotation-text" text-anchor="start">INSERT SQL</text>
+    </g>
+    <g class="m-node m-note" id="m65235d__note__a3" data-role="annotation">
+      <text x="106.5" y="179" class="m-label t-label annotation-text" text-anchor="start">SELECT SQL (recorded_at, temperature, pressure)</text>
+    </g>
+  </g>
+</svg>
