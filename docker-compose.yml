@@ -45,5 +45,14 @@ services:
     depends_on:
       - prometheus
 
+  simulateur:
+    image: sroumar/simulateur-multivac:latest
+    container_name: industrypulse-simulator
+    pull_policy: always
+    environment:
+      API_URL: http://api:8080/api/v1
+    depends_on:
+      - api
+
 volumes:
   industrypulse_data:
